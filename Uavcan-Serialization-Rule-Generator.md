@@ -34,6 +34,7 @@ and the following message for a cruise controller. Filename: 12.CruiseControl.1.
 >\# Cruise control
 >
 >PIDController.1.0 cruise_control_pid
+>
 >@sealed
 >
 >@assert _offset_.max <= (64 * 8)     # One CAN FD frames max
