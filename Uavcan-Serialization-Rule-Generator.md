@@ -17,7 +17,7 @@ All compound t ypes are flattened when generating serialization rules. This resu
 ### Example
 
 Consider the following stand-alone datatype, representing a PID controller. Filename: PIDController.1.0.uavcan
-># PID Controller
+>\# PID Controller
 >float32 p_term
 >float32 i_term
 >float32 d_term
@@ -27,7 +27,7 @@ Consider the following stand-alone datatype, representing a PID controller. File
 
 and the following message for a cruise controller. Filename: 12.CruiseControl.1.0.uavcan
 
-># Cruise control
+>\# Cruise control
 >PIDController.1.0 cruise_control_pid
 
 Flattening the Cruise Control message would result in a list of three uavcan channels, with basetype FLOAT, Size 32 and fieldname CruiseControl.cruise_control_pid_x_term
