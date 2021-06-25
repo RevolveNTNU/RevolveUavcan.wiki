@@ -14,7 +14,9 @@ The Compound type has the following properties:
 
 # Field
 A field represents a line in a dsdl file that are not comments or dividers/@ handles. ie:
-> uint8 command
+```
+ uint8 command
+```
 is a field. 
 
 Fields have two properties, a DSDL Type and a name. The DSDL type in the above example is uint8, while the name is "command"
